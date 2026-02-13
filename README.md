@@ -32,14 +32,6 @@ A modern, high-performance portfolio website built with React, Tailwind CSS, and
     git push -u origin main
     ```
 
-### Netlify
-1.  Log in to Netlify and click "Add new site" > "Import from existing project".
-2.  Connect to GitHub and select your portfolio repository.
-3.  **Build Settings**:
-    *   **Build command**: `npm run build`
-    *   **Publish directory**: `dist`
-4.  Click "Deploy site".
-
 ### Vercel
 1.  Log in to Vercel and click "Add New..." > "Project".
 2.  Import your GitHub repository.
