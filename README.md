@@ -2,30 +2,6 @@
 
 A modern, high-performance portfolio website built with React, Tailwind CSS, and Framer Motion. Features a cyberpunk aesthetic with neon accents, glassmorphism, and smooth animations.
 
-## 📁 Folder Structure
-
-```
-portfolio/
-├── public/              # Static assets
-├── src/
-│   ├── components/      # React components
-│   │   ├── About.jsx
-│   │   ├── Achievements.jsx
-│   │   ├── Contact.jsx
-│   │   ├── Footer.jsx
-│   │   ├── Hero.jsx
-│   │   ├── Navbar.jsx
-│   │   ├── Projects.jsx
-│   │   └── Skills.jsx
-│   ├── App.jsx          # Main layout component
-│   ├── index.css        # Global styles & Tailwind directives
-│   └── main.jsx         # Entry point
-├── index.html           # HTML template
-├── postcss.config.js    # PostCSS configuration
-├── tailwind.config.js   # Tailwind CSS configuration
-└── vite.config.js       # Vite configuration
-```
-
 ## 🚀 Getting Started
 
 1.  **Install Dependencies**
